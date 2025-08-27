@@ -1,0 +1,33 @@
+<head>
+<title>Biodata</title>
+</head>
+<body background="file:///C|/xampp/htdocs/TUGAS BESAR/batumerah.jpg"
+<table border="1" style="width: 700px;">
+<tr><td align="center" colspan="3" bgcolor="red"><font color="blue" size="20px">
+<b>BIODATA</b>
+</font></td></tr>
+<tr>
+<td rowspan="5" width="100px">
+<img src="ramadan.jpg" width="150px" height="200px" border="2">
+</td>
+<td bgcolor="#0000FF">NAMA </td>
+<td> Rahman Ramadhan</td>
+</tr>
+<tr>
+<td bgcolor="#0000FF"> UMUR </td>
+<td> 19 TAHUN </td>
+</tr>
+<tr>
+<td bgcolor="#0000FF"> ALAMAT </td>
+<td> kp Mariuk </td>
+</tr>
+<tr>
+<td bgcolor="#0000FF"> HOBI </td>
+<td> Olahraga </td>
+</tr>
+<tr>
+<td align="center" colspan="2" bgcolor="white"> <a href="https://www.anaktekno.com"><a>https://www.instagram.com/invites/contact/?i=1k78cz6vos3gr&utm_content=434k12j </a> </td>
+</tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<html>
+<head><title>Formulir Tabel</title>
+</head>
+<body background="bekgrond.jpg"> 
+	<form method="post" action="Menu.html">
+   <h2>Data Diri</h2>
+   <p><b>Harap isi data diri Anda</b></p>
+   <form>
+      <table>
+         <tr>
+            <td>Nama</td>
+            <td><input type="text" name="nama"></td>
+         </tr>
+         <tr>
+            <td>Nim</td>
+            <td><input type="text" name="nim"></td>
+           <tr>
+           <td>Password</td>
+           <td><input type"text" name="pw">></td>
+         </tr>
+         <tr>
+            <td>Jenis Kelamin</td>
+            <td>
+               <input type="radio" value="L" name="jenis_kelamin">Laki-laki 
+               <input type="radio" value="P" name="jenis_kelamin">Perempuan 
+            </td>
+         </tr>
+         <tr>
+            <td>Program Studi</td>
+            <td>
+               <select name="prodi">
+                  <option value="">pilih</option>
+                  <option value="PBSI">Pendidikan bahasa sastra indonesia</option>
+                  <option value="SI">Sistem Informasi</option>
+                  <option value="PTI">Pendidikan Teknologi Informasi</option>
+               </select>
+            </td>
+         </tr>
+         <tr>
+            <td>Hobi</td>
+            <td>
+               <input type="checkbox" name="hobi[]" value="Menyanyi">Olahraga<br>
+               <input type="checkbox" name="hobi[]" value="Memancing">Main Game<br>
+               <input type="checkbox" name="hobi[]" value="Main Game">Berenang<br>
+               <input type="checkbox" name="hobi[]" value="Main Game">Belajar<br>
+               <input type="checkbox" name="hobi[]" value="Main Game">Nonton film<br>
+            </td>
+         </tr>
+         <tr>
+            <td>Alamat</td>
+            <td>
+               <textarea name="alamat" cols="30" rows="4"></textarea>
+            </td>
+         </tr>
+         <tr>
+            <td></td>
+            <td>
+               <input type="submit" name="simpan" value="Simpan">
+               <input type="reset" value="hapus form">
+               <input type="submit" value="klik untuk ke Menu">
+            </td>
+         </tr>
+      </table>
+   </form>
+    
+</body>
+</html>
